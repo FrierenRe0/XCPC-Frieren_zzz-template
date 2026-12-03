@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Frieren Vault note/I - 构造/贪心构造.md",
+                "file": "Frieren Vault note/C - 图论/树/拓扑 - 有优先顺序的多源BFS/习题：/交替闭合路径 - 多色等价处理.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "贪心构造"
+              "title": "交替闭合路径 - 多色等价处理"
             }
           }
         ]
@@ -234,9 +234,11 @@
   },
   "active": "3d6757442f271c37",
   "lastOpenFiles": [
+    "Frieren Vault note/B - 数据结构/并查集/A - 并查集 - 模板.md",
+    "Frieren Vault note/C - 图论/树/拓扑 - 有优先顺序的多源BFS/习题：/交替闭合路径 - 多色等价处理.md",
+    "Frieren Vault note/I - 构造/贪心构造.md",
     "Frieren Vault note/A - 基础算法/贪心/贪心题集/mask 掩码贪心筛选 - Leetcode周赛520.md",
     "Frieren Vault note/A - 基础算法/贪心/贪心题集/未命名.md",
-    "Frieren Vault note/I - 构造/贪心构造.md",
     "Frieren Vault note/G - 数论/二进制/位运算/按位取反、按位与、按位或、按位异或满足的运算法则.md",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/数据结构优化 + dp/单队优化/I. Gotta Go Fast - 单调队列 + dp.md",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/数据结构优化 + dp/LIS",
@@ -267,9 +269,7 @@
     "Frieren Vault note/C - 图论/树/拓扑 - 有优先顺序的多源BFS/拓扑排序.md",
     "Frieren Vault note/C - 图论/树/拓扑 - 有优先顺序的多源BFS/习题：",
     "Frieren Vault note/C - 图论/树/基环树/外向基环树.md",
-    "Frieren Vault note/C - 图论/树/基环树/内向基环树.md",
     "Frieren Vault note/C - 图论/树/基环树/习题：",
-    "Frieren Vault note/C - 图论/树/dfn序/习题 ：.md",
     "截图文件/屏幕截图 2026-04-08 170918.png",
     "截图文件/屏幕截图 2026-04-07 093348.png",
     "截图文件/屏幕截图 2026-04-07 120732.png",

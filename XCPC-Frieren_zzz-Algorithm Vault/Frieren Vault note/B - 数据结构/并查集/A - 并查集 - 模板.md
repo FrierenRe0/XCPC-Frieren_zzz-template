@@ -1,6 +1,6 @@
 --并查集基本模板:
---
-```c++
+
+```
 vector<int> p;       // p数组用于记录1到n(对应下标化)对应的父节点
 vector<int> sz;      // 集合大小
 int count = maxn;    // count代表连通块的数量
