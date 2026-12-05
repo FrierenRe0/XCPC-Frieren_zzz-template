@@ -41,9 +41,10 @@ void add(int pos, int val) {
 
 C++
 ```
+const int INF = 1e18;
 int rangeMax(int l, int r) {
     r++; // 将闭区间 [l, r] 转化为左闭右开区间 [l, r + 1)
-    int res = -1e18;
+    int res = -INF;
     for (l += n, r += n; l < r; l /= 2, r /= 2) {
         if (l % 2) res = max(res, w[l++]);
         if (r % 2) res = max(res, w[--r]);
@@ -73,6 +74,7 @@ int rangeMax(int l, int r) {
 
 C++
 ```
+//背景 : 单点更新，区间查询极值
 struct ZKW {
     vector<int> w;
     int n;
