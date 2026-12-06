@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Frieren Vault note/B - 数据结构/线段树/(非递归) ZKW线段树 - 维护区间极值.md",
+                "file": "Frieren Vault note/B - 数据结构/线段树/单点更新，区间查询/(递归) 单点修改，区间查询.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "(非递归) ZKW线段树 - 维护区间极值"
+              "title": "(递归) 单点修改，区间查询"
             }
           }
         ]
@@ -234,8 +234,12 @@
   },
   "active": "3d6757442f271c37",
   "lastOpenFiles": [
+    "Frieren Vault note/B - 数据结构/线段树/单点更新，区间查询/(非递归) ZKW线段树.md",
+    "Frieren Vault note/B - 数据结构/线段树/单点更新，区间查询/(递归) 单点修改，区间查询.md",
+    "Frieren Vault note/B - 数据结构/线段树/单点更新，区间查询",
+    "Frieren Vault note/B - 数据结构/数状数组/A - 一维树状数组 - 普通BIT/A02 - 范围增加，范围查询 - 2个树状数组.md",
+    "Frieren Vault note/B - 数据结构/数状数组/A - 一维树状数组 - 普通BIT/A01 - 单点修改，范围查询  or  范围修改，单点查询 (差分).md",
     "Frieren Vault note/J - 杂类/template , class 的定义.md",
-    "Frieren Vault note/B - 数据结构/线段树/(非递归) ZKW线段树 - 维护区间极值.md",
     "Frieren Vault note/C - 图论/树/拓扑 - 有优先顺序的多源BFS/习题：/交替染色环 - 多色等价处理.md",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/二分+dp/dp + 二分.md",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/背包问题/01 - 完全 - 分组 - 多重 - 混合 - 树上背包.md",
@@ -264,12 +268,7 @@
     "CLAUDE.md.tmp.16360.1b30b448bcc2",
     "Obsidian Vault note/G - 数论/二进制/集合/子集问题 - 二进制.md",
     "Frieren Vault note/C - 图论/树/基环树/习题：/Leetcode - 2127. 参加会议的最多员工数.md",
-    "Frieren Vault note/B - 数据结构/字典树 - 前缀树/B - (二进制 or 0-1)字典树/A1 - (变形)查找第 K (小 or 大) - 高位分类贪心/习题：.md",
-    "Frieren Vault note/B - 数据结构/字典树 - 前缀树/B - (二进制 or 0-1)字典树/A1 - (变形)查找第 K (小 or 大) - 高位分类贪心/(变形)查找第 K (小 or 大) - 高位分类贪心.md",
-    "Frieren Vault note/B - 数据结构/字典树 - 前缀树/B - (二进制 or 0-1)字典树/A0 - 查找极值 - 二进制高位暴力贪心/查找极值 - 二进制高位暴力贪心.md",
-    "Frieren Vault note/G - 数论/二进制/集合/容斥原理.md",
     "Frieren Vault note/C - 图论/树/拓扑 - 有优先顺序的多源BFS/习题：",
-    "Frieren Vault note/C - 图论/树/基环树/习题：",
     "截图文件/屏幕截图 2026-04-08 170918.png",
     "截图文件/屏幕截图 2026-04-07 093348.png",
     "截图文件/屏幕截图 2026-04-07 120732.png",

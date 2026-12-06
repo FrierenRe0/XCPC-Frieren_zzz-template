@@ -1,6 +1,7 @@
 
-虽然结构体命名为 `BIT`，但这段代码**并不是树状数组**（传统树状数组无法直接维护任意区间最值），而是一棵**非递归线段树（又称 ZKW 线段树）**，用于支持 **0-indexed（下标 `0` 到 `n - 1`）的单点修改与区间最大值查询**。
+一棵**非递归线段树（又称 ZKW 线段树 , 完全等效于线段树单点修改与区间极值，求和查询版本，ZKW是一个非递归版本，空间开销相较于更小）**，用于支持 **0-indexed（下标 `0` 到 `n - 1`）的单点修改与区间极值，求和查询 **。
 
+## 这里分析对于区间极大值维护逻辑 - 其他查询逻辑等效
 ### 一、底层数组 `w` 的空间布局
 
 这棵树用一维数组 `w` 存储一棵自底向上的完全二叉树（实际使用下标 `1` 到 `2n - 1`）：
@@ -75,26 +76,94 @@ int rangeMax(int l, int r) {
 C++
 ```
 //背景 : 单点更新，区间查询极值
+template <typename T = long long>
 struct ZKW {
-    vector<int> w;
-    int n;
-    BIT(int n) : n(n), w(2 * n + 1) {}
+    struct Node {
+        T sum;
+        T mx;
+        T mn;
+    };
 
-    void add(int pos, int val) {
-        for (w[pos += n] = val; pos > 1; pos /= 2) {
-            w[pos / 2] = max(w[pos], w[pos ^ 1]);
+    // 幺元（空区间默认值）
+    static constexpr Node ID = {
+        T(0),
+        std::numeric_limits<T>::lowest(),
+        std::numeric_limits<T>::max()
+    };
+
+    // 统一合并逻辑（区间和、最大值、最小值均满足交换律与结合律）
+    static Node merge(const Node& a, const Node& b) {
+        return {
+            a.sum + b.sum,
+            std::max(a.mx, b.mx),
+            std::min(a.mn, b.mn)
+        };
+    }
+
+    int n;
+    std::vector<Node> w;
+
+    explicit ZKW(int size) : n(size), w(2 * size + 2, ID) {}
+
+    // 向上汇总信息
+    void up(int i) {
+        w[i] = merge(w[i << 1], w[i << 1 | 1]);
+    }
+
+    // O(N) 建树：自动兼容 0-indexed (size == n) 与 1-indexed (size == n + 1)
+    void build(const std::vector<T>& arr) {
+        if ((int)arr.size() == n) {
+            for (int i = 0; i < n; ++i) {
+                w[i + n] = {arr[i], arr[i], arr[i]};
+            }
+        } else {
+            for (int i = 1; i <= n; ++i) {
+                w[i + n] = {arr[i], arr[i], arr[i]};
+            }
+        }
+        for (int i = n; i >= 1; --i) {
+            up(i);
         }
     }
 
-    int rangeMax(int l, int r) {
-        r++; // 使用开区间实现
-        int res = -1e18;
-        for (l += n, r += n; l < r; l /= 2, r /= 2) {
-            if (l % 2) res = max(res, w[l++]);
-            if (r % 2) res = max(res, w[--r]);
+    // 单点重置/赋值：arr[pos] = val
+    void update(int pos, T val) {
+        pos += n;
+        w[pos] = {val, val, val};
+        for (pos >>= 1; pos >= 1; pos >>= 1) {
+            up(pos);
+        }
+    }
+
+    // 单点增加：arr[pos] += val
+    void add(int pos, T val) {
+        pos += n;
+        if (w[pos].mx == ID.mx) { // 未初始化位置视为从 0 开始累加
+            w[pos] = {val, val, val};
+        } else {
+            w[pos].sum += val;
+            w[pos].mx += val;
+            w[pos].mn += val;
+        }
+        for (pos >>= 1; pos >= 1; pos >>= 1) {
+            up(pos);
+        }
+    }
+
+    // 统一闭区间查询 [l, r]：一次循环同时合并 sum, max, min
+    Node query(int l, int r) const {
+        Node res = ID;
+        for (l += n, r += n + 1; l < r; l >>= 1, r >>= 1) {
+            if (l & 1) res = merge(res, w[l++]);
+            if (r & 1) res = merge(res, w[--r]);
         }
         return res;
     }
+
+    // 便捷对外接口
+    T rangeMax(int l, int r) const { return query(l, r).mx; }
+    T rangeMin(int l, int r) const { return query(l, r).mn; }
+    T rangeSum(int l, int r) const { return query(l, r).sum; }
 };
 ```
 
