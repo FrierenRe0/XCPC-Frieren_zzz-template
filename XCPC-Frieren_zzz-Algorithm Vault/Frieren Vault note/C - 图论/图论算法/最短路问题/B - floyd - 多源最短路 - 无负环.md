@@ -189,7 +189,6 @@ int findTheCity(int n, vector<vector<int>>& edges, int distanceThreshold) {
         }
     }
 
----
 	int ans = -1;//定义-1表示待定
     int min_cnt = n;
     for(int i = 0;i < n;i++) {
