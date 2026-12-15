@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Frieren Vault note/E - 动态规划 记忆搜索 - dp/线性dp/习题：.md",
+                "file": "Frieren Vault note/A - 基础算法/二分/习题：/精度二分.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "习题："
+              "title": "精度二分"
             }
           }
         ]
@@ -94,7 +94,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 237.5
+    "width": 455.8999938964844
   },
   "right": {
     "id": "f49b4aa84207e019",
@@ -217,7 +217,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 375.89996337890625
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -234,6 +234,11 @@
   },
   "active": "3d6757442f271c37",
   "lastOpenFiles": [
+    "Frieren Vault note/A - 基础算法/二分/二分算法.md",
+    "Frieren Vault note/A - 基础算法/二分/习题：/精度二分.md",
+    "Frieren Vault note/A - 基础算法/二分/习题：",
+    "Frieren Vault note/A - 基础算法/二分/未命名.md",
+    "Frieren Vault note/E - 动态规划 记忆搜索 - dp/线性dp/习题：.md",
     "一些经典问题集合/矩阵覆盖问题.md",
     "一些经典问题集合/矩阵的圈型遍历.md",
     "一些经典问题集合/Top-k问题.md",
@@ -241,7 +246,6 @@
     "一些经典问题集合/中位数贪心.md",
     "一些经典问题集合/逆序对.md",
     "一些经典问题集合/区间问题.md",
-    "Frieren Vault note/E - 动态规划 记忆搜索 - dp/线性dp/习题：.md",
     "Frieren Vault note/B - 数据结构/并查集/B - 带权并查集.md",
     "Frieren Vault note/B - 数据结构/并查集/A - 并查集 - 模板.md",
     "Frieren Vault note/B - 数据结构/并查集/C - 0-1(异或)并查集.md",
@@ -258,9 +262,6 @@
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/树形dp/习题.md",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/树形dp/树形dp.md",
     "Frieren Vault note/G - 数论/组合数学/预处理 - 组合数.md",
-    "Frieren Vault note/C - 图论/树/拓扑 - 有优先顺序的多源BFS/习题：/26网络赛第一场 ：C - Permutation Inversions.md",
-    "Frieren Vault note/I - 构造/贪心构造.md",
-    "Frieren Vault note/A - 基础算法/贪心/贪心题集/mask 掩码贪心筛选 - Leetcode周赛520.md",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/数据结构优化 + dp/LIS",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/数据结构优化 + dp/单队优化",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/数据结构优化 + dp",
@@ -269,7 +270,6 @@
     "Frieren Vault note/problems/cf-74c/problem.toml",
     "Frieren Vault note/problems/cf-74c",
     "CLAUDE.md.tmp.16360.1b30b448bcc2",
-    "Frieren Vault note/C - 图论/树/拓扑 - 有优先顺序的多源BFS/习题：",
     "截图文件/屏幕截图 2026-04-08 170918.png",
     "截图文件/屏幕截图 2026-04-07 093348.png",
     "截图文件/屏幕截图 2026-04-07 120732.png",
