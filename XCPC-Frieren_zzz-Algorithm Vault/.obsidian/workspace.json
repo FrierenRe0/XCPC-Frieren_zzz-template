@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Frieren Vault note/B - 数据结构/树/二叉树/笛卡尔树/习题：/26ICPC-杭州  M - 使其可被整除.md",
+                "file": "Frieren Vault note/A - 基础算法/差分/习题：/等差数列差分 - 双数组维护.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "26ICPC-杭州  M - 使其可被整除"
+              "title": "等差数列差分 - 双数组维护"
             }
           }
         ]
@@ -232,15 +232,24 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "1cff170b5ea531be",
+  "active": "3d6757442f271c37",
   "lastOpenFiles": [
-    "Frieren Vault note/G - 数论/质因数.md",
+    "Frieren Vault note/A - 基础算法/差分/差分.md",
+    "Frieren Vault note/A - 基础算法/差分/习题：/等差数列差分 - 双数组维护.md",
+    "Frieren Vault note/A - 基础算法/差分/习题：/题单.md",
+    "Frieren Vault note/A - 基础算法/差分/习题：",
+    "Frieren Vault note/E - 动态规划 记忆搜索 - dp/背包问题/01 - 完全 - 分组 - 多重 - 混合 - 树上背包.md",
+    "Frieren Vault note/B - 数据结构/ordered_set (节点记录该子树大小)/ordered_set(底层红黑树 - 平衡二叉搜索树).md",
+    "Frieren Vault note/A - 基础算法/双指针，滑窗/双指针，滑动窗口.md",
+    "Frieren Vault note/A - 基础算法/前缀和/前缀和 - 一维 二维.md",
+    "Frieren Vault note/A - 基础算法/前缀和/例题.md",
+    "Frieren Vault note/A - 基础算法/二分/二分算法.md",
     "Frieren Vault note/B - 数据结构/树/二叉树/笛卡尔树/习题：/26ICPC-杭州  M - 使其可被整除.md",
+    "Frieren Vault note/G - 数论/质因数.md",
     "Frieren Vault note/B - 数据结构/树/二叉树",
     "Frieren Vault note/B - 数据结构/树/二叉树/笛卡尔树/A - 笛卡尔树 (static) - Cartesian Tree.md",
     "Frieren Vault note/B - 数据结构/树/二叉树/笛卡尔树/习题：/E - Yet Another Array Counting Problem.md",
     "Frieren Vault note/A - 基础算法/二分/习题：/精度二分.md",
-    "Frieren Vault note/A - 基础算法/二分/二分算法.md",
     "Frieren Vault note/A - 基础算法/二分/习题：",
     "Frieren Vault note/A - 基础算法/二分/未命名.md",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/线性dp/习题：.md",
@@ -254,22 +263,13 @@
     "Frieren Vault note/B - 数据结构/并查集/B - 带权并查集.md",
     "Frieren Vault note/B - 数据结构/并查集/A - 并查集 - 模板.md",
     "Frieren Vault note/B - 数据结构/并查集/C - 0-1(异或)并查集.md",
-    "Frieren Vault note/C - 图论/图论算法/最短路问题/B - floyd - 多源最短路 - 无负环.md",
-    "Frieren Vault note/B - 数据结构/数状数组/A - 一维树状数组 - 普通BIT/A01 - 单点修改，范围查询  or  范围修改，单点查询 (差分).md",
-    "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/二分+dp/dp + 二分.md",
-    "Frieren Vault note/B - 数据结构/线段树/单点更新，区间查询/(递归) 单点修改，区间查询.md",
-    "Frieren Vault note/B - 数据结构/线段树/单点更新，区间查询/(非递归) ZKW线段树.md",
-    "Frieren Vault note/B - 数据结构/数状数组/A - 一维树状数组 - 普通BIT/A02 - 范围增加，范围查询 - 2个树状数组.md",
     "Frieren Vault note/B - 数据结构/线段树/单点更新，区间查询",
-    "Frieren Vault note/J - 杂类/template , class 的定义.md",
-    "Frieren Vault note/B - 数据结构/树/拓扑 - 有优先顺序的多源BFS/习题：/交替染色环 - 多色等价处理.md",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/数据结构优化 + dp/LIS",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/数据结构优化 + dp/单队优化",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/数据结构优化 + dp",
     "Frieren Vault note/build/cf-74c.pdf",
     "Frieren Vault note/problems/cf-74c/samples",
     "Frieren Vault note/problems/cf-74c/problem.toml",
-    "Frieren Vault note/problems/cf-74c",
     "截图文件/屏幕截图 2026-04-08 170918.png",
     "截图文件/屏幕截图 2026-04-07 093348.png",
     "截图文件/屏幕截图 2026-04-07 120732.png",
