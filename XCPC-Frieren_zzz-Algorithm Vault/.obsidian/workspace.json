@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Frieren Vault note/I - 构造/贪心构造/习题：.md",
+                "file": "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/二分+dp/数据结构优化dp/J - 橘子群岛.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "习题："
+              "title": "J - 橘子群岛"
             }
           }
         ]
@@ -232,10 +232,16 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "06532555c7a18ece",
+  "active": "3d6757442f271c37",
   "lastOpenFiles": [
-    "Frieren Vault note/I - 构造/贪心构造/贪心构造.md",
+    "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/二分+dp/前后缀分解dp/ECUSTPC 2026 Fall - 一分为二.md",
+    "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/二分+dp/数据结构优化dp/J - 橘子群岛.md",
+    "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/二分+dp/数据结构优化dp",
+    "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/二分+dp/前后缀分解dp",
+    "Frieren Vault note/B - 数据结构/双端队列 - deque/单调队列/单调队列.md",
+    "Frieren Vault note/B - 数据结构/树/二叉树/笛卡尔树/A - 笛卡尔树 (static) - Cartesian Tree.md",
     "Frieren Vault note/I - 构造/贪心构造/习题：.md",
+    "Frieren Vault note/I - 构造/贪心构造/贪心构造.md",
     "Frieren Vault note/H - 字符串/kmp/kmp - 字符串快速比对.md",
     "Frieren Vault note/H - 字符串/kmp/习题：.md",
     "Frieren Vault note/G - 数论/质因数.md",
@@ -252,15 +258,11 @@
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/线性dp/习题：.md",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/树形dp/习题：.md",
     "Frieren Vault note/E - 动态规划 记忆搜索 - dp/区间dp/题单.md",
-    "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/二分+dp/F-小月的订单.md",
-    "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/二分+dp/ECUSTPC 2026 Fall - 一分为二.md",
+    "Frieren Vault note/E - 动态规划 记忆搜索 - dp/动态规划 - 结合/二分+dp/前后缀分解dp/F-小月的订单.md",
     "一些经典问题集合/前后缀分解/未命名.md",
     "一些经典问题集合/前后缀分解",
     "一些经典问题集合/Top-k问题.md",
     "一些经典问题集合/中位数贪心.md",
-    "一些经典问题集合/树上0-1字典树 - 0-1trie.md",
-    "一些经典问题集合/区间问题.md",
-    "一些经典问题集合/两个正方形的重叠关系.md",
     "Frieren Vault note/C - 图论/图论算法/DFS - 基于stack",
     "Frieren Vault note/C - 图论/图论算法/BFS - 基于queue",
     "Frieren Vault note/C - 图论/图论算法/最小生成树",
@@ -268,8 +270,6 @@
     "Frieren Vault note/A - 基础算法/前缀和/习题：",
     "Frieren Vault note/A - 基础算法/差分/习题：",
     "Frieren Vault note/B - 数据结构/树/二叉树",
-    "Frieren Vault note/A - 基础算法/二分/习题：",
-    "Frieren Vault note/B - 数据结构/线段树/单点更新，区间查询",
     "截图文件/屏幕截图 2026-04-08 170918.png",
     "截图文件/屏幕截图 2026-04-07 093348.png",
     "截图文件/屏幕截图 2026-04-07 120732.png",
