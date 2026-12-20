@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Frieren Vault note/G - 数论/叉积.md",
+                "file": "一些经典问题集合/离线处理/二维偏序 + 树状数组.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "叉积"
+              "title": "二维偏序 + 树状数组"
             }
           }
         ]
@@ -232,8 +232,13 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "3d6757442f271c37",
+  "active": "06532555c7a18ece",
   "lastOpenFiles": [
+    "一些经典问题集合/离线处理",
+    "Frieren Vault note/B - 数据结构/数状数组/A - 一维树状数组 - 普通BIT/A01 - 单点修改，范围查询  or  范围修改，单点查询 (差分).md",
+    "一些经典问题集合/离线处理/二维偏序 + 树状数组.md",
+    "Frieren Vault note/B - 数据结构/数状数组/题型：",
+    "Frieren Vault note/G - 数论/叉积.md",
     "Frieren Vault note/G - 数论/费马小定理.md",
     "Frieren Vault note/G - 数论/质因数.md",
     "Frieren Vault note/G - 数论/埃式筛 线性筛.md",
@@ -243,7 +248,6 @@
     "Frieren Vault note/G - 数论/C++库接口处理",
     "Frieren Vault note/B - 数据结构/stack栈/笛卡尔树/A - 笛卡尔树 (static) - Cartesian Tree.md",
     "Frieren Vault note/B - 数据结构/stack栈/单调栈.md",
-    "Frieren Vault note/B - 数据结构/数状数组/A - 一维树状数组 - 普通BIT/A01 - 单点修改，范围查询  or  范围修改，单点查询 (差分).md",
     "Frieren Vault note/G - 数论/abel求和/习题 ：/Leetcode - 153周赛 . Q3.md",
     "Frieren Vault note/G - 数论/abel求和/abel求和公式.md",
     "Frieren Vault note/G - 数论/abel求和/习题 ：",
@@ -257,19 +261,15 @@
     "Frieren Vault note/I - 构造/贪心构造/贪心构造.md",
     "Frieren Vault note/H - 字符串/kmp/kmp - 字符串快速比对.md",
     "Frieren Vault note/H - 字符串/kmp/习题：.md",
-    "Frieren Vault note/G - 数论/叉积.md",
     "Frieren Vault note/G - 数论/二进制/集合/容斥原理.md",
     "Frieren Vault note/F - 博弈论/题单.md",
     "Frieren Vault note/B - 数据结构/树/树的直径/tree diameter - 树形dp.md",
     "Frieren Vault note/B - 数据结构/树/树的直径/习题：.md",
     "Frieren Vault note/B - 数据结构/树/树的遍历 - 前中后序/习题：.md",
     "一些经典问题集合/逆序对.md",
-    "Frieren Vault note/B - 数据结构/ST表/习题：.md",
-    "Frieren Vault note/E - 动态规划 记忆搜索 - dp/线性dp/习题：.md",
     "一些经典问题集合/前后缀分解",
     "Frieren Vault note/C - 图论/图论算法/DFS - 基于stack",
     "Frieren Vault note/C - 图论/图论算法/BFS - 基于queue",
-    "Frieren Vault note/C - 图论/图论算法/最小生成树",
     "截图文件/屏幕截图 2026-04-08 170918.png",
     "截图文件/屏幕截图 2026-04-07 093348.png",
     "截图文件/屏幕截图 2026-04-07 120732.png",
