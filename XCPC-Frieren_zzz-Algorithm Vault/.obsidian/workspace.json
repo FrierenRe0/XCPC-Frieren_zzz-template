@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Frieren Vault note/G - 数论/费马小定理.md",
+                "file": "Frieren Vault note/G - 数论/C++库接口处理/最大公因数 - gcd/exgcd/费马小定理.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -238,7 +238,7 @@
   "active": "3d6757442f271c37",
   "lastOpenFiles": [
     "Frieren Vault note/G - 数论/C++库接口处理/最大公因数 - gcd/裴蜀定理（Bézout's identity）/定理与推理.md",
-    "Frieren Vault note/G - 数论/费马小定理.md",
+    "Frieren Vault note/G - 数论/C++库接口处理/最大公因数 - gcd/exgcd/费马小定理.md",
     "Frieren Vault note/G - 数论/质因数.md",
     "CLAUDE.md",
     "Frieren Vault note/B - 数据结构/stack栈/单调栈.md",
